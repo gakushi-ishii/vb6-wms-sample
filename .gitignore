@@ -1,0 +1,22 @@
+# VB6 / Windows
+*.vbw
+*.exe
+*.dll
+*.ocx
+*.tmp
+*.bak
+*.lnk
+Thumbs.db
+Desktop.ini
+
+# Logs
+logs/
+*.log
+
+# Build artifacts
+*.pdb
+
+# Data/report samples (必要なら除外を外してください)
+db/
+seed/
+sql/
